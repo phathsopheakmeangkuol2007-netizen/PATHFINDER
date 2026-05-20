@@ -1,0 +1,6 @@
+{
+  "name": "Pathfinder: Career Roadmap Platform",
+  "description": "A premium, dark-themed career discovery and study platform helping professionals discover, plan, and follow structured learning paths.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

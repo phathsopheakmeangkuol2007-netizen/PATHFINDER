@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Syne:wght@400..800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Syne", sans-serif;
+  
+  --color-brand-dark: #0A0A0F;
+  --color-brand-amber: #F5A623;
+}
+
+@layer base {
+  body {
+    @apply bg-brand-dark text-white font-sans selection:bg-brand-amber/30 selection:text-brand-amber;
+  }
+}
+
+@layer utilities {
+  .amber-glow {
+    box-shadow: 0 0 20px rgba(245, 166, 35, 0.2);
+  }
+  .amber-text-glow {
+    text-shadow: 0 0 10px rgba(245, 166, 35, 0.4);
+  }
+  .glass-card {
+    @apply bg-white/5 backdrop-blur-md border border-white/10;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 6px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-track {
+    @apply bg-transparent;
+  }
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    @apply bg-white/10 rounded-full hover:bg-brand-amber/40 transition-colors;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
